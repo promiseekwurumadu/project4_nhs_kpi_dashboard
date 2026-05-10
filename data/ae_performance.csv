@@ -1,0 +1,241 @@
+period,trust_name,total_attendances,four_hour_target_pct,total_admissions,avg_wait_minutes,is_winter_month
+2023-01,Barts Health NHS Trust,17231,59.4,5031,258.0,True
+2023-01,University Hospitals Birmingham NHS FT,17810,66.0,5361,253.0,True
+2023-01,Leeds Teaching Hospitals NHS Trust,6527,79.1,1806,212.0,True
+2023-01,Manchester University NHS FT,8849,74.6,2882,228.0,True
+2023-01,Newcastle Upon Tyne Hospitals NHS FT,12454,83.4,3353,142.0,True
+2023-01,Oxford University Hospitals NHS FT,8520,75.7,2313,149.0,True
+2023-01,Cambridge University Hospitals NHS FT,13329,71.7,3710,268.0,True
+2023-01,Sheffield Teaching Hospitals NHS FT,13800,72.3,4144,162.0,True
+2023-01,Bristol NHS Foundation Trust,4340,73.9,1351,266.0,True
+2023-01,Nottingham University Hospitals NHS Trust,6960,61.4,1878,129.0,True
+2023-01,Kings College Hospital NHS FT,14692,75.5,4395,162.0,True
+2023-01,Guy's and St Thomas' NHS FT,6611,66.8,2076,224.0,True
+2023-01,Imperial College Healthcare NHS Trust,17746,62.1,4809,131.0,True
+2023-01,University College London Hospitals NHS FT,17476,74.6,5341,125.0,True
+2023-01,Liverpool University Hospitals NHS FT,16725,84.8,5818,141.0,True
+2023-01,Salford Royal NHS FT,7270,71.5,2497,206.0,True
+2023-01,Southend University Hospital NHS FT,16449,74.8,5412,227.0,True
+2023-01,Norfolk and Norwich University Hospitals NHS FT,8810,77.5,2437,201.0,True
+2023-01,Leicester University Hospitals NHS Trust,7637,64.9,2018,212.0,True
+2023-01,Plymouth Hospitals NHS Trust,10066,70.2,3485,214.0,True
+2023-02,Barts Health NHS Trust,14618,71.3,4316,237.0,True
+2023-02,University Hospitals Birmingham NHS FT,9904,58.4,3232,221.0,True
+2023-02,Leeds Teaching Hospitals NHS Trust,8309,66.5,2824,127.0,True
+2023-02,Manchester University NHS FT,11821,72.4,3323,262.0,True
+2023-02,Newcastle Upon Tyne Hospitals NHS FT,17131,64.0,4519,125.0,True
+2023-02,Oxford University Hospitals NHS FT,9880,65.4,3299,123.0,True
+2023-02,Cambridge University Hospitals NHS FT,10638,60.6,3445,207.0,True
+2023-02,Sheffield Teaching Hospitals NHS FT,16258,64.4,4788,209.0,True
+2023-02,Bristol NHS Foundation Trust,15526,59.9,4305,130.0,True
+2023-02,Nottingham University Hospitals NHS Trust,8322,76.3,2621,153.0,True
+2023-02,Kings College Hospital NHS FT,16456,64.6,5456,276.0,True
+2023-02,Guy's and St Thomas' NHS FT,14173,76.6,4787,177.0,True
+2023-02,Imperial College Healthcare NHS Trust,6658,64.4,2091,191.0,True
+2023-02,University College London Hospitals NHS FT,6854,69.4,2160,243.0,True
+2023-02,Liverpool University Hospitals NHS FT,8016,80.3,2372,175.0,True
+2023-02,Salford Royal NHS FT,7949,60.9,2598,221.0,True
+2023-02,Southend University Hospital NHS FT,10457,75.0,2843,227.0,True
+2023-02,Norfolk and Norwich University Hospitals NHS FT,7967,65.9,2274,243.0,True
+2023-02,Leicester University Hospitals NHS Trust,3318,68.1,979,160.0,True
+2023-02,Plymouth Hospitals NHS Trust,3973,76.5,1226,140.0,True
+2023-03,Barts Health NHS Trust,15438,67.9,4788,234.0,True
+2023-03,University Hospitals Birmingham NHS FT,11429,64.4,3300,157.0,True
+2023-03,Leeds Teaching Hospitals NHS Trust,8614,84.6,2482,159.0,True
+2023-03,Manchester University NHS FT,15992,87.0,4657,221.0,True
+2023-03,Newcastle Upon Tyne Hospitals NHS FT,3759,82.1,1066,126.0,True
+2023-03,Oxford University Hospitals NHS FT,13667,72.6,3810,167.0,True
+2023-03,Cambridge University Hospitals NHS FT,5491,72.0,1867,135.0,True
+2023-03,Sheffield Teaching Hospitals NHS FT,14593,76.1,4441,158.0,True
+2023-03,Bristol NHS Foundation Trust,13619,67.2,3726,230.0,True
+2023-03,Nottingham University Hospitals NHS Trust,10918,64.7,2880,126.0,True
+2023-03,Kings College Hospital NHS FT,15384,85.5,5044,252.0,True
+2023-03,Guy's and St Thomas' NHS FT,4790,64.3,1383,137.0,True
+2023-03,Imperial College Healthcare NHS Trust,17486,84.6,5471,164.0,True
+2023-03,University College London Hospitals NHS FT,6353,57.9,2017,175.0,True
+2023-03,Liverpool University Hospitals NHS FT,10611,84.4,3468,135.0,True
+2023-03,Salford Royal NHS FT,7302,78.7,1841,151.0,True
+2023-03,Southend University Hospital NHS FT,17648,82.9,4448,204.0,True
+2023-03,Norfolk and Norwich University Hospitals NHS FT,16666,65.8,5288,201.0,True
+2023-03,Leicester University Hospitals NHS Trust,6395,68.9,1927,144.0,True
+2023-03,Plymouth Hospitals NHS Trust,12498,63.8,4129,121.0,True
+2023-04,Barts Health NHS Trust,17728,85.2,5538,235.0,False
+2023-04,University Hospitals Birmingham NHS FT,6998,76.2,1937,200.0,False
+2023-04,Leeds Teaching Hospitals NHS Trust,3657,88.8,1233,240.0,False
+2023-04,Manchester University NHS FT,13169,86.4,3878,178.0,False
+2023-04,Newcastle Upon Tyne Hospitals NHS FT,7877,74.2,2281,179.0,False
+2023-04,Oxford University Hospitals NHS FT,7162,80.5,2323,231.0,False
+2023-04,Cambridge University Hospitals NHS FT,13513,88.7,3932,200.0,False
+2023-04,Sheffield Teaching Hospitals NHS FT,7128,90.6,2310,240.0,False
+2023-04,Bristol NHS Foundation Trust,12732,90.0,4001,260.0,False
+2023-04,Nottingham University Hospitals NHS Trust,9086,90.9,2272,156.0,False
+2023-04,Kings College Hospital NHS FT,15224,89.9,5267,121.0,False
+2023-04,Guy's and St Thomas' NHS FT,8067,74.5,2185,225.0,False
+2023-04,Imperial College Healthcare NHS Trust,12136,82.9,3134,222.0,False
+2023-04,University College London Hospitals NHS FT,4367,66.7,1496,165.0,False
+2023-04,Liverpool University Hospitals NHS FT,14431,94.5,4791,178.0,False
+2023-04,Salford Royal NHS FT,12105,90.2,3388,147.0,False
+2023-04,Southend University Hospital NHS FT,4793,87.4,1607,139.0,False
+2023-04,Norfolk and Norwich University Hospitals NHS FT,14611,94.8,4541,252.0,False
+2023-04,Leicester University Hospitals NHS Trust,8387,70.5,2567,252.0,False
+2023-04,Plymouth Hospitals NHS Trust,17650,82.0,4586,265.0,False
+2023-05,Barts Health NHS Trust,9996,72.4,3028,268.0,False
+2023-05,University Hospitals Birmingham NHS FT,13042,78.7,3506,267.0,False
+2023-05,Leeds Teaching Hospitals NHS Trust,8061,83.3,2462,183.0,False
+2023-05,Manchester University NHS FT,5660,81.6,1918,227.0,False
+2023-05,Newcastle Upon Tyne Hospitals NHS FT,9597,76.9,2441,183.0,False
+2023-05,Oxford University Hospitals NHS FT,15546,83.6,4471,120.0,False
+2023-05,Cambridge University Hospitals NHS FT,11858,91.2,3618,186.0,False
+2023-05,Sheffield Teaching Hospitals NHS FT,10782,80.9,3729,195.0,False
+2023-05,Bristol NHS Foundation Trust,4120,83.5,1203,140.0,False
+2023-05,Nottingham University Hospitals NHS Trust,8677,85.5,2808,231.0,False
+2023-05,Kings College Hospital NHS FT,10522,79.3,2865,218.0,False
+2023-05,Guy's and St Thomas' NHS FT,11769,72.8,3062,271.0,False
+2023-05,Imperial College Healthcare NHS Trust,5416,93.8,1672,266.0,False
+2023-05,University College London Hospitals NHS FT,16225,85.8,4874,233.0,False
+2023-05,Liverpool University Hospitals NHS FT,4405,74.6,1227,122.0,False
+2023-05,Salford Royal NHS FT,3755,74.8,1000,191.0,False
+2023-05,Southend University Hospital NHS FT,15837,75.2,4234,278.0,False
+2023-05,Norfolk and Norwich University Hospitals NHS FT,14150,77.2,4561,234.0,False
+2023-05,Leicester University Hospitals NHS Trust,5842,87.6,1864,135.0,False
+2023-05,Plymouth Hospitals NHS Trust,13266,70.6,4090,169.0,False
+2023-06,Barts Health NHS Trust,3010,69.4,1005,124.0,False
+2023-06,University Hospitals Birmingham NHS FT,7467,92.8,2191,221.0,False
+2023-06,Leeds Teaching Hospitals NHS Trust,15595,68.2,4538,194.0,False
+2023-06,Manchester University NHS FT,17706,78.7,5191,275.0,False
+2023-06,Newcastle Upon Tyne Hospitals NHS FT,6558,75.7,1759,160.0,False
+2023-06,Oxford University Hospitals NHS FT,15570,74.2,4314,251.0,False
+2023-06,Cambridge University Hospitals NHS FT,13948,73.0,3692,197.0,False
+2023-06,Sheffield Teaching Hospitals NHS FT,4967,65.7,1546,214.0,False
+2023-06,Bristol NHS Foundation Trust,14542,88.8,4814,165.0,False
+2023-06,Nottingham University Hospitals NHS Trust,13590,86.0,4684,165.0,False
+2023-06,Kings College Hospital NHS FT,12493,85.0,3984,206.0,False
+2023-06,Guy's and St Thomas' NHS FT,17340,66.9,4601,208.0,False
+2023-06,Imperial College Healthcare NHS Trust,10725,78.6,2782,228.0,False
+2023-06,University College London Hospitals NHS FT,4624,79.6,1380,265.0,False
+2023-06,Liverpool University Hospitals NHS FT,3491,76.3,1157,205.0,False
+2023-06,Salford Royal NHS FT,3275,94.2,924,124.0,False
+2023-06,Southend University Hospital NHS FT,17435,72.4,5976,173.0,False
+2023-06,Norfolk and Norwich University Hospitals NHS FT,7962,75.1,2014,133.0,False
+2023-06,Leicester University Hospitals NHS Trust,9439,67.4,2788,145.0,False
+2023-06,Plymouth Hospitals NHS Trust,4279,84.5,1218,275.0,False
+2023-07,Barts Health NHS Trust,16069,76.1,4949,191.0,False
+2023-07,University Hospitals Birmingham NHS FT,3123,75.0,978,127.0,False
+2023-07,Leeds Teaching Hospitals NHS Trust,15644,79.2,4697,142.0,False
+2023-07,Manchester University NHS FT,9083,82.9,2278,186.0,False
+2023-07,Newcastle Upon Tyne Hospitals NHS FT,12762,92.3,3727,200.0,False
+2023-07,Oxford University Hospitals NHS FT,3951,91.4,1223,273.0,False
+2023-07,Cambridge University Hospitals NHS FT,17587,90.7,5037,215.0,False
+2023-07,Sheffield Teaching Hospitals NHS FT,16947,72.3,5723,221.0,False
+2023-07,Bristol NHS Foundation Trust,5328,93.2,1796,204.0,False
+2023-07,Nottingham University Hospitals NHS Trust,4823,86.2,1474,226.0,False
+2023-07,Kings College Hospital NHS FT,15981,87.6,4832,180.0,False
+2023-07,Guy's and St Thomas' NHS FT,12358,81.7,4274,239.0,False
+2023-07,Imperial College Healthcare NHS Trust,4125,74.4,1248,169.0,False
+2023-07,University College London Hospitals NHS FT,8884,79.5,2315,257.0,False
+2023-07,Liverpool University Hospitals NHS FT,12479,87.2,3422,263.0,False
+2023-07,Salford Royal NHS FT,17234,76.0,5126,192.0,False
+2023-07,Southend University Hospital NHS FT,6747,88.4,1754,121.0,False
+2023-07,Norfolk and Norwich University Hospitals NHS FT,17463,86.5,5812,183.0,False
+2023-07,Leicester University Hospitals NHS Trust,6610,82.9,2030,183.0,False
+2023-07,Plymouth Hospitals NHS Trust,5944,77.7,1718,222.0,False
+2023-08,Barts Health NHS Trust,15599,81.6,4238,263.0,False
+2023-08,University Hospitals Birmingham NHS FT,8718,84.4,2237,201.0,False
+2023-08,Leeds Teaching Hospitals NHS Trust,10347,93.6,3532,226.0,False
+2023-08,Manchester University NHS FT,4342,76.3,1261,141.0,False
+2023-08,Newcastle Upon Tyne Hospitals NHS FT,12752,82.0,3953,127.0,False
+2023-08,Oxford University Hospitals NHS FT,11804,66.0,3855,160.0,False
+2023-08,Cambridge University Hospitals NHS FT,5297,72.7,1502,269.0,False
+2023-08,Sheffield Teaching Hospitals NHS FT,9012,66.2,2578,245.0,False
+2023-08,Bristol NHS Foundation Trust,9634,76.6,2915,215.0,False
+2023-08,Nottingham University Hospitals NHS Trust,3327,82.3,1070,142.0,False
+2023-08,Kings College Hospital NHS FT,9176,69.6,3088,273.0,False
+2023-08,Guy's and St Thomas' NHS FT,14091,71.3,4556,225.0,False
+2023-08,Imperial College Healthcare NHS Trust,17357,85.0,5159,136.0,False
+2023-08,University College London Hospitals NHS FT,8924,75.7,2756,169.0,False
+2023-08,Liverpool University Hospitals NHS FT,13556,89.1,3605,212.0,False
+2023-08,Salford Royal NHS FT,6026,77.6,1831,254.0,False
+2023-08,Southend University Hospital NHS FT,15447,72.4,3885,161.0,False
+2023-08,Norfolk and Norwich University Hospitals NHS FT,6430,81.9,2024,206.0,False
+2023-08,Leicester University Hospitals NHS Trust,8558,85.1,2483,125.0,False
+2023-08,Plymouth Hospitals NHS Trust,17927,86.0,4901,139.0,False
+2023-09,Barts Health NHS Trust,10537,79.1,2857,202.0,False
+2023-09,University Hospitals Birmingham NHS FT,12760,73.1,3492,197.0,False
+2023-09,Leeds Teaching Hospitals NHS Trust,13473,68.6,3792,186.0,False
+2023-09,Manchester University NHS FT,11207,92.1,3492,215.0,False
+2023-09,Newcastle Upon Tyne Hospitals NHS FT,9164,65.6,2401,272.0,False
+2023-09,Oxford University Hospitals NHS FT,13335,76.4,4438,125.0,False
+2023-09,Cambridge University Hospitals NHS FT,4044,70.2,1355,156.0,False
+2023-09,Sheffield Teaching Hospitals NHS FT,6169,82.7,1780,259.0,False
+2023-09,Bristol NHS Foundation Trust,10924,84.2,2872,267.0,False
+2023-09,Nottingham University Hospitals NHS Trust,3627,93.8,1196,276.0,False
+2023-09,Kings College Hospital NHS FT,3392,73.0,931,275.0,False
+2023-09,Guy's and St Thomas' NHS FT,4004,78.1,1118,190.0,False
+2023-09,Imperial College Healthcare NHS Trust,15078,65.4,4618,190.0,False
+2023-09,University College London Hospitals NHS FT,10896,92.1,3045,204.0,False
+2023-09,Liverpool University Hospitals NHS FT,10918,65.7,3502,166.0,False
+2023-09,Salford Royal NHS FT,4135,71.9,1268,192.0,False
+2023-09,Southend University Hospital NHS FT,11803,77.6,4062,238.0,False
+2023-09,Norfolk and Norwich University Hospitals NHS FT,6501,82.9,1652,231.0,False
+2023-09,Leicester University Hospitals NHS Trust,13302,91.3,4625,249.0,False
+2023-09,Plymouth Hospitals NHS Trust,13039,87.5,4060,246.0,False
+2023-10,Barts Health NHS Trust,3424,75.8,1117,258.0,False
+2023-10,University Hospitals Birmingham NHS FT,15658,73.8,5245,223.0,False
+2023-10,Leeds Teaching Hospitals NHS Trust,6042,69.0,2068,257.0,False
+2023-10,Manchester University NHS FT,15676,92.8,4671,255.0,False
+2023-10,Newcastle Upon Tyne Hospitals NHS FT,10772,75.2,2818,213.0,False
+2023-10,Oxford University Hospitals NHS FT,12612,73.1,3170,136.0,False
+2023-10,Cambridge University Hospitals NHS FT,16243,82.3,4644,211.0,False
+2023-10,Sheffield Teaching Hospitals NHS FT,15669,87.6,4249,125.0,False
+2023-10,Bristol NHS Foundation Trust,15020,83.3,3996,193.0,False
+2023-10,Nottingham University Hospitals NHS Trust,15380,90.2,4388,127.0,False
+2023-10,Kings College Hospital NHS FT,13416,76.5,3766,174.0,False
+2023-10,Guy's and St Thomas' NHS FT,14045,86.7,3683,265.0,False
+2023-10,Imperial College Healthcare NHS Trust,10443,87.4,2821,186.0,False
+2023-10,University College London Hospitals NHS FT,5935,65.4,1738,183.0,False
+2023-10,Liverpool University Hospitals NHS FT,17500,74.8,6095,170.0,False
+2023-10,Salford Royal NHS FT,11648,87.4,3869,275.0,False
+2023-10,Southend University Hospital NHS FT,8511,68.0,2279,255.0,False
+2023-10,Norfolk and Norwich University Hospitals NHS FT,17579,66.6,4484,271.0,False
+2023-10,Leicester University Hospitals NHS Trust,15924,71.7,4648,259.0,False
+2023-10,Plymouth Hospitals NHS Trust,11426,73.4,3095,272.0,False
+2023-11,Barts Health NHS Trust,13561,93.0,3869,273.0,False
+2023-11,University Hospitals Birmingham NHS FT,17888,90.0,5057,276.0,False
+2023-11,Leeds Teaching Hospitals NHS Trust,9547,92.2,2502,231.0,False
+2023-11,Manchester University NHS FT,14464,86.5,4218,168.0,False
+2023-11,Newcastle Upon Tyne Hospitals NHS FT,3816,78.8,1034,234.0,False
+2023-11,Oxford University Hospitals NHS FT,8324,90.6,2557,217.0,False
+2023-11,Cambridge University Hospitals NHS FT,11953,66.3,3887,128.0,False
+2023-11,Sheffield Teaching Hospitals NHS FT,17066,78.9,5804,212.0,False
+2023-11,Bristol NHS Foundation Trust,17125,84.1,5172,215.0,False
+2023-11,Nottingham University Hospitals NHS Trust,8825,76.1,2387,130.0,False
+2023-11,Kings College Hospital NHS FT,3129,81.0,907,200.0,False
+2023-11,Guy's and St Thomas' NHS FT,14510,91.3,4751,132.0,False
+2023-11,Imperial College Healthcare NHS Trust,14498,71.9,3859,218.0,False
+2023-11,University College London Hospitals NHS FT,8002,69.5,2361,239.0,False
+2023-11,Liverpool University Hospitals NHS FT,14148,92.3,4158,229.0,False
+2023-11,Salford Royal NHS FT,9503,93.0,2774,193.0,False
+2023-11,Southend University Hospital NHS FT,8663,74.2,2787,196.0,False
+2023-11,Norfolk and Norwich University Hospitals NHS FT,15966,90.4,4958,189.0,False
+2023-11,Leicester University Hospitals NHS Trust,16215,76.3,4254,202.0,False
+2023-11,Plymouth Hospitals NHS Trust,5117,73.6,1733,160.0,False
+2023-12,Barts Health NHS Trust,16432,63.6,5563,198.0,True
+2023-12,University Hospitals Birmingham NHS FT,8928,86.7,3033,133.0,True
+2023-12,Leeds Teaching Hospitals NHS Trust,7016,78.2,2066,151.0,True
+2023-12,Manchester University NHS FT,7582,78.3,2573,271.0,True
+2023-12,Newcastle Upon Tyne Hospitals NHS FT,16875,67.1,4860,135.0,True
+2023-12,Oxford University Hospitals NHS FT,4775,83.5,1482,270.0,True
+2023-12,Cambridge University Hospitals NHS FT,4672,75.2,1386,235.0,True
+2023-12,Sheffield Teaching Hospitals NHS FT,10758,77.3,3712,216.0,True
+2023-12,Bristol NHS Foundation Trust,6018,70.6,1944,256.0,True
+2023-12,Nottingham University Hospitals NHS Trust,14684,83.0,3745,212.0,True
+2023-12,Kings College Hospital NHS FT,10892,68.1,3693,168.0,True
+2023-12,Guy's and St Thomas' NHS FT,11739,72.1,3117,183.0,True
+2023-12,Imperial College Healthcare NHS Trust,13840,84.9,4578,160.0,True
+2023-12,University College London Hospitals NHS FT,12146,76.3,3729,162.0,True
+2023-12,Liverpool University Hospitals NHS FT,6450,76.0,1808,128.0,True
+2023-12,Salford Royal NHS FT,17363,58.1,5934,251.0,True
+2023-12,Southend University Hospital NHS FT,3232,75.3,1122,254.0,True
+2023-12,Norfolk and Norwich University Hospitals NHS FT,7003,82.5,2239,157.0,True
+2023-12,Leicester University Hospitals NHS Trust,8188,81.2,2818,257.0,True
+2023-12,Plymouth Hospitals NHS Trust,13028,86.5,4387,242.0,True
